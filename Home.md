@@ -5,6 +5,6 @@ The deployed website is basically a dashboard consisting of two sections:
 
 ![poem_info](https://github.com/rochiecuevas/poetry/blob/master/static/images/fig1.png)
 
-1. **Comparison of poets' works.**
+2.  **Comparison of poets' works.** An image of the keyword network shows the most important keywords among the poems and how they are linked together through co-occurrence. Three static bar graphs compare poem lengths, lexical diversities, and sentiments among the three authors.
 
 ![poet_info](https://github.com/rochiecuevas/poetry/blob/master/static/images/fig2.png)
